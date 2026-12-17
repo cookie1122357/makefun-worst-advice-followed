@@ -1,13 +1,14 @@
-"""One Line: The Worst Advice You Ever Actually Followed entry (v1 draft).
+"""One Line: The Worst Advice You Ever Actually Followed entry.
 
-First draft from the Gemini brainstorm; polished in v2.
+Final: the cache-clearing advice, the deleted production database,
+and the empty desk it cost. One line, well under the 140 cap.
 """
 
 import os
 
 LINE = (
-    '"Just use rm -rf / to clear cache." Cost: wiped production, '
-    "got fired, now live in a cave fighting raccoons for berries."
+    '"Clear the cache," they said. I deleted production instead; '
+    "now the database is empty, and so is my desk."
 )
 
 LIMIT = 140
